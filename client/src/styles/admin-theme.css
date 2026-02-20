@@ -1,0 +1,185 @@
+/* Fixed Admin Dashboard with proper contrast */
+
+.admin-dashboard {
+  background-color: var(--fastshop-gray-50);
+  color: var(--fastshop-gray-800);
+}
+
+.admin-sidebar {
+  background-color: var(--fastshop-secondary);
+  color: var(--fastshop-white);
+}
+
+.admin-sidebar .menu-item {
+  color: var(--fastshop-gray-300);
+}
+
+.admin-sidebar .menu-item:hover,
+.admin-sidebar .menu-item.active {
+  background-color: var(--fastshop-secondary-light);
+  color: var(--fastshop-white);
+}
+
+.admin-header {
+  background-color: var(--fastshop-white);
+  color: var(--fastshop-gray-800);
+  border-bottom: 1px solid var(--fastshop-gray-200);
+}
+
+.admin-card {
+  background-color: var(--fastshop-white);
+  color: var(--fastshop-gray-800);
+  border: 1px solid var(--fastshop-gray-200);
+}
+
+.admin-card .card-title {
+  color: var(--fastshop-gray-800);
+}
+
+.admin-card .card-content {
+  color: var(--fastshop-gray-700);
+}
+
+.admin-stats-card {
+  background: linear-gradient(135deg, var(--fastshop-primary) 0%, var(--fastshop-primary-dark) 100%);
+  color: var(--fastshop-black);
+}
+
+.admin-stats-card .stat-value {
+  color: var(--fastshop-black);
+  font-weight: 700;
+}
+
+.admin-stats-card .stat-title {
+  color: var(--fastshop-gray-600);
+}
+
+.admin-table {
+  background-color: var(--fastshop-white);
+  color: var(--fastshop-gray-800);
+}
+
+.admin-table th {
+  background-color: var(--fastshop-gray-100);
+  color: var(--fastshop-gray-800);
+  font-weight: 600;
+}
+
+.admin-table td {
+  color: var(--fastshop-gray-700);
+  border-bottom: 1px solid var(--fastshop-gray-200);
+}
+
+.admin-btn-primary {
+  background-color: var(--fastshop-primary);
+  color: var(--fastshop-black);
+  border: none;
+  font-weight: 600;
+}
+
+.admin-btn-primary:hover {
+  background-color: var(--fastshop-primary-light);
+  color: var(--fastshop-black);
+}
+
+.admin-btn-secondary {
+  background-color: var(--fastshop-secondary);
+  color: var(--fastshop-white);
+  border: none;
+  font-weight: 600;
+}
+
+.admin-btn-secondary:hover {
+  background-color: var(--fastshop-secondary-light);
+  color: var(--fastshop-white);
+}
+
+.admin-input {
+  background-color: var(--fastshop-white);
+  color: var(--fastshop-gray-800);
+  border: 1px solid var(--fastshop-gray-300);
+}
+
+.admin-input:focus {
+  border-color: var(--fastshop-primary);
+  box-shadow: 0 0 0 3px rgba(0, 230, 118, 0.1);
+}
+
+.admin-badge-success {
+  background-color: var(--fastshop-success);
+  color: var(--fastshop-white);
+}
+
+.admin-badge-warning {
+  background-color: var(--fastshop-warning);
+  color: var(--fastshop-black);
+}
+
+.admin-badge-error {
+  background-color: var(--fastshop-error);
+  color: var(--fastshop-white);
+}
+
+.admin-badge-info {
+  background-color: var(--fastshop-info);
+  color: var(--fastshop-white);
+}
+
+/* Logo styles */
+.admin-logo {
+  height: 40px;
+  width: auto;
+  max-width: 150px;
+}
+
+/* Dark mode adjustments */
+.dark .admin-dashboard {
+  background-color: var(--fastshop-secondary);
+  color: var(--fastshop-gray-300);
+}
+
+.dark .admin-header {
+  background-color: var(--fastshop-secondary-light);
+  color: var(--fastshop-gray-300);
+  border-bottom-color: var(--fastshop-gray-700);
+}
+
+.dark .admin-card {
+  background-color: var(--fastshop-secondary-light);
+  color: var(--fastshop-gray-300);
+  border-color: var(--fastshop-gray-700);
+}
+
+.dark .admin-card .card-title {
+  color: var(--fastshop-gray-200);
+}
+
+.dark .admin-card .card-content {
+  color: var(--fastshop-gray-400);
+}
+
+.dark .admin-table {
+  background-color: var(--fastshop-secondary-light);
+  color: var(--fastshop-gray-300);
+}
+
+.dark .admin-table th {
+  background-color: var(--fastshop-gray-800);
+  color: var(--fastshop-gray-200);
+}
+
+.dark .admin-table td {
+  color: var(--fastshop-gray-400);
+  border-bottom-color: var(--fastshop-gray-700);
+}
+
+.dark .admin-input {
+  background-color: var(--fastshop-gray-800);
+  color: var(--fastshop-gray-200);
+  border-color: var(--fastshop-gray-600);
+}
+
+.dark .admin-input:focus {
+  border-color: var(--fastshop-primary);
+  box-shadow: 0 0 0 3px rgba(0, 230, 118, 0.2);
+}

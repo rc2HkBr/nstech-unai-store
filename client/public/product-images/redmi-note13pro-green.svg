@@ -1,0 +1,54 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Redmi Note 13 Pro - Green -->
+  <defs>
+    <linearGradient id="redmiGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34d399;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="redmiScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1f2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#111827;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Phone body -->
+  <rect x="50" y="50" width="300" height="500" rx="30" fill="url(#redmiGreen)" stroke="#059669" stroke-width="2"/>
+  
+  <!-- Screen -->
+  <rect x="70" y="90" width="260" height="420" rx="25" fill="url(#redmiScreen)"/>
+  
+  <!-- Punch hole camera -->
+  <circle cx="320" cy="120" r="6" fill="#000"/>
+  
+  <!-- MIUI interface -->
+  <rect x="80" y="140" width="240" height="60" rx="15" fill="#1f2937" opacity="0.8"/>
+  
+  <!-- App icons -->
+  <rect x="90" y="220" width="40" height="40" rx="10" fill="#FF6900"/>
+  <rect x="140" y="220" width="40" height="40" rx="10" fill="#00D4AA"/>
+  <rect x="190" y="220" width="40" height="40" rx="10" fill="#FF6B35"/>
+  <rect x="240" y="220" width="40" height="40" rx="10" fill="#4ECDC4"/>
+  
+  <rect x="90" y="270" width="40" height="40" rx="10" fill="#45B7D1"/>
+  <rect x="140" y="270" width="40" height="40" rx="10" fill="#96CEB4"/>
+  <rect x="190" y="270" width="40" height="40" rx="10" fill="#FFEAA7"/>
+  
+  <!-- Camera module (back) -->
+  <rect x="60" y="350" width="120" height="80" rx="20" fill="#059669" stroke="#10b981" stroke-width="1"/>
+  <circle cx="85" cy="375" r="15" fill="#000"/>
+  <circle cx="115" cy="375" r="15" fill="#000"/>
+  <circle cx="145" cy="375" r="15" fill="#000"/>
+  <circle cx="100" cy="405" r="12" fill="#000"/>
+  
+  <!-- 200MP text -->
+  <text x="110" y="340" text-anchor="middle" fill="white" font-size="8" font-family="Arial" font-weight="bold">200MP</text>
+  
+  <!-- Redmi logo -->
+  <text x="200" y="420" text-anchor="middle" fill="white" font-size="16" font-family="Arial" font-weight="bold">Redmi</text>
+  
+  <!-- Model text -->
+  <text x="200" y="500" text-anchor="middle" fill="#059669" font-size="14" font-family="Arial" font-weight="bold">Note 13 Pro</text>
+  <text x="200" y="520" text-anchor="middle" fill="#10b981" font-size="12" font-family="Arial">128GB - Forest Green</text>
+</svg>

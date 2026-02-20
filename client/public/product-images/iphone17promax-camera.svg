@@ -1,0 +1,61 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- iPhone 17 Pro Max Camera Detail -->
+  <defs>
+    <radialGradient id="lensGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#333333;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#555555;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="proLens" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1565C0;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#0D47A1;stop-opacity:0.6" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="600" fill="#0a0a0a"/>
+  
+  <!-- Main camera module -->
+  <rect x="50" y="50" width="300" height="200" rx="25" fill="#1a1a1a" stroke="#333" stroke-width="2"/>
+  
+  <!-- Triple camera system -->
+  <!-- Wide camera -->
+  <circle cx="120" cy="100" r="35" fill="url(#lensGradient)" stroke="#666" stroke-width="3"/>
+  <circle cx="120" cy="100" r="25" fill="url(#proLens)"/>
+  <circle cx="120" cy="100" r="15" fill="#000"/>
+  <text x="120" y="145" text-anchor="middle" fill="#fff" font-size="10" font-family="Arial">48MP Wide</text>
+  
+  <!-- Ultra Wide camera -->
+  <circle cx="280" cy="100" r="35" fill="url(#lensGradient)" stroke="#666" stroke-width="3"/>
+  <circle cx="280" cy="100" r="25" fill="url(#proLens)"/>
+  <circle cx="280" cy="100" r="15" fill="#000"/>
+  <text x="280" y="145" text-anchor="middle" fill="#fff" font-size="10" font-family="Arial">48MP Ultra Wide</text>
+  
+  <!-- Telephoto camera -->
+  <circle cx="200" cy="180" r="35" fill="url(#lensGradient)" stroke="#666" stroke-width="3"/>
+  <circle cx="200" cy="180" r="25" fill="url(#proLens)"/>
+  <circle cx="200" cy="180" r="15" fill="#000"/>
+  <text x="200" y="225" text-anchor="middle" fill="#fff" font-size="10" font-family="Arial">48MP Telephoto</text>
+  
+  <!-- Flash -->
+  <circle cx="120" cy="220" r="12" fill="#fff" opacity="0.9"/>
+  
+  <!-- LiDAR scanner -->
+  <rect x="280" y="210" width="20" height="20" rx="5" fill="#333" stroke="#666" stroke-width="1"/>
+  
+  <!-- Camera specifications -->
+  <text x="200" y="300" text-anchor="middle" fill="#4CAF50" font-size="16" font-family="Arial" font-weight="bold">Pro Camera System</text>
+  <text x="200" y="320" text-anchor="middle" fill="#fff" font-size="12" font-family="Arial">• 48MP Main Camera ƒ/1.78</text>
+  <text x="200" y="340" text-anchor="middle" fill="#fff" font-size="12" font-family="Arial">• 48MP Ultra Wide ƒ/2.2</text>
+  <text x="200" y="360" text-anchor="middle" fill="#fff" font-size="12" font-family="Arial">• 48MP Telephoto ƒ/2.8</text>
+  <text x="200" y="380" text-anchor="middle" fill="#fff" font-size="12" font-family="Arial">• 8x Optical Zoom Range</text>
+  <text x="200" y="400" text-anchor="middle" fill="#fff" font-size="12" font-family="Arial">• LiDAR Scanner</text>
+  
+  <!-- Pro features -->
+  <text x="200" y="450" text-anchor="middle" fill="#FFC107" font-size="14" font-family="Arial" font-weight="bold">ProRAW • ProRes • Night Mode</text>
+  <text x="200" y="470" text-anchor="middle" fill="#FFC107" font-size="14" font-family="Arial" font-weight="bold">Portrait Mode • Cinematic Mode</text>
+  
+  <!-- Apple branding -->
+  <text x="200" y="550" text-anchor="middle" fill="#666" font-size="14" font-family="Arial">iPhone 17 Pro Max Camera</text>
+</svg>

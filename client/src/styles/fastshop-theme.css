@@ -1,0 +1,404 @@
+/* Fastshop Theme - Baseado no design da Fastshop */
+
+/* Cores principais da Fastshop */
+:root {
+  --fastshop-primary: #00ff7a;
+  --fastshop-primary-dark: #00cc61;
+  --fastshop-primary-light: #59ff9c;
+  
+  --fastshop-secondary: #0b0b0d;
+  --fastshop-secondary-dark: #060608;
+  --fastshop-secondary-light: #141417;
+  
+  --fastshop-white: #0b0b0d;
+  --fastshop-gray-50: #101013;
+  --fastshop-gray-100: #141417;
+  --fastshop-gray-200: #1e1e22;
+  --fastshop-gray-300: #2a2a30;
+  --fastshop-gray-400: #5c5c66;
+  --fastshop-gray-500: #8a8a94;
+  --fastshop-gray-600: #b3b3bb;
+  --fastshop-gray-700: #d1d1d7;
+  --fastshop-gray-800: #ededf0;
+  --fastshop-gray-900: #f7f7f9;
+  --fastshop-black: #ffffff;
+  
+  --fastshop-success: #21c55d;
+  --fastshop-warning: #f59e0b;
+  --fastshop-error: #ef4444;
+  --fastshop-info: #38bdf8;
+  
+  --fastshop-font-primary: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --fastshop-font-secondary: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  
+  --fastshop-spacing-xs: 0.25rem;
+  --fastshop-spacing-sm: 0.5rem;
+  --fastshop-spacing-md: 1rem;
+  --fastshop-spacing-lg: 1.5rem;
+  --fastshop-spacing-xl: 2rem;
+  --fastshop-spacing-2xl: 3rem;
+  
+  --fastshop-radius-sm: 0.25rem;
+  --fastshop-radius-md: 0.5rem;
+  --fastshop-radius-lg: 0.75rem;
+  --fastshop-radius-xl: 1rem;
+  
+  --fastshop-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --fastshop-shadow-md: 0 6px 12px -4px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+  --fastshop-shadow-lg: 0 16px 30px -10px rgba(0, 0, 0, 0.6);
+  --fastshop-shadow-xl: 0 24px 50px -20px rgba(0, 0, 0, 0.7);
+  
+  --fastshop-transition-fast: 0.15s ease-in-out;
+  --fastshop-transition-normal: 0.3s ease-in-out;
+  --fastshop-transition-slow: 0.5s ease-in-out;
+}
+
+/* Fastshop Button Styles */
+.fastshop-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--fastshop-font-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  border-radius: var(--fastshop-radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all var(--fastshop-transition-fast);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.fastshop-btn-primary {
+  background-color: var(--fastshop-primary);
+  color: var(--fastshop-white);
+  box-shadow: var(--fastshop-shadow-sm);
+}
+
+.fastshop-btn-primary:hover {
+  background-color: var(--fastshop-primary-dark);
+  box-shadow: 0 0 20px rgba(0, 255, 122, 0.35), var(--fastshop-shadow-md);
+  transform: translateY(-1px);
+}
+
+.fastshop-btn-secondary {
+  background-color: var(--fastshop-secondary);
+  color: var(--fastshop-white);
+  box-shadow: var(--fastshop-shadow-sm);
+}
+
+.fastshop-btn-secondary:hover {
+  background-color: var(--fastshop-secondary-dark);
+  box-shadow: var(--fastshop-shadow-md);
+  transform: translateY(-1px);
+}
+
+.fastshop-btn-outline {
+  background-color: transparent;
+  color: var(--fastshop-primary);
+  border: 2px solid var(--fastshop-primary);
+}
+
+.fastshop-btn-outline:hover {
+  background-color: var(--fastshop-primary);
+  color: var(--fastshop-white);
+  box-shadow: 0 0 18px rgba(0, 255, 122, 0.3);
+}
+
+/* Fastshop Card Styles */
+.fastshop-card {
+  background-color: var(--fastshop-white);
+  border-radius: var(--fastshop-radius-lg);
+  box-shadow: var(--fastshop-shadow-md);
+  overflow: hidden;
+  transition: all var(--fastshop-transition-normal);
+}
+
+.fastshop-card:hover {
+  box-shadow: var(--fastshop-shadow-lg);
+  transform: translateY(-2px);
+}
+
+.fastshop-card-header {
+  padding: var(--fastshop-spacing-lg);
+  border-bottom: 1px solid var(--fastshop-gray-200);
+}
+
+.fastshop-card-body {
+  padding: var(--fastshop-spacing-lg);
+}
+
+.fastshop-card-footer {
+  padding: var(--fastshop-spacing-lg);
+  border-top: 1px solid var(--fastshop-gray-200);
+  background-color: var(--fastshop-gray-50);
+}
+
+/* Fastshop Product Card */
+.fastshop-product-card {
+  background-color: var(--fastshop-white);
+  border-radius: var(--fastshop-radius-lg);
+  box-shadow: var(--fastshop-shadow-sm);
+  overflow: hidden;
+  transition: all var(--fastshop-transition-normal);
+  border: 1px solid var(--fastshop-gray-200);
+}
+
+.fastshop-product-card:hover {
+  box-shadow: 0 0 28px rgba(0, 255, 122, 0.15), var(--fastshop-shadow-lg);
+  transform: translateY(-4px);
+  border-color: var(--fastshop-primary);
+}
+
+.fastshop-product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background-color: var(--fastshop-gray-50);
+  padding: var(--fastshop-spacing-md);
+}
+
+.fastshop-product-info {
+  padding: var(--fastshop-spacing-lg);
+}
+
+.fastshop-product-title {
+  font-family: var(--fastshop-font-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--fastshop-gray-800);
+  margin-bottom: var(--fastshop-spacing-sm);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.fastshop-product-price {
+  font-family: var(--fastshop-font-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--fastshop-primary);
+  margin-bottom: var(--fastshop-spacing-sm);
+}
+
+.fastshop-product-price-original {
+  font-size: 1rem;
+  color: var(--fastshop-gray-500);
+  text-decoration: line-through;
+  margin-right: var(--fastshop-spacing-sm);
+}
+
+.fastshop-product-installments {
+  font-size: 0.875rem;
+  color: var(--fastshop-gray-600);
+  margin-bottom: var(--fastshop-spacing-md);
+}
+
+/* Fastshop Navigation */
+.fastshop-nav {
+  background-color: var(--fastshop-white);
+  box-shadow: var(--fastshop-shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid var(--fastshop-gray-300);
+}
+
+.fastshop-nav-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--fastshop-spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 5rem;
+}
+
+.fastshop-nav-logo {
+  font-family: var(--fastshop-font-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--fastshop-primary);
+  text-decoration: none;
+}
+
+.fastshop-nav-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--fastshop-spacing-xl);
+}
+
+.fastshop-nav-link {
+  font-family: var(--fastshop-font-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--fastshop-gray-700);
+  text-decoration: none;
+  transition: color var(--fastshop-transition-fast);
+}
+
+.fastshop-nav-link:hover {
+  color: var(--fastshop-primary);
+}
+
+/* Fastshop Filter Sidebar */
+.fastshop-filter-sidebar {
+  background-color: var(--fastshop-white);
+  border-radius: var(--fastshop-radius-lg);
+  box-shadow: var(--fastshop-shadow-sm);
+  padding: var(--fastshop-spacing-lg);
+  border: 1px solid var(--fastshop-gray-200);
+}
+
+.fastshop-filter-group {
+  margin-bottom: var(--fastshop-spacing-xl);
+}
+
+.fastshop-filter-title {
+  font-family: var(--fastshop-font-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  color: #45D13E;
+  margin-bottom: var(--fastshop-spacing-md);
+}
+
+.fastshop-filter-option {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--fastshop-spacing-sm);
+}
+
+.fastshop-filter-checkbox {
+  margin-right: var(--fastshop-spacing-sm);
+}
+
+.fastshop-filter-label {
+  font-size: 0.875rem;
+  color: #45D13E;
+  cursor: pointer;
+}
+
+/* Fastshop Search Bar */
+.fastshop-search-container {
+  position: relative;
+  flex: 1;
+  max-width: 500px;
+}
+
+.fastshop-search-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 3rem;
+  border: 2px solid var(--fastshop-gray-300);
+  border-radius: var(--fastshop-radius-lg);
+  font-size: 0.875rem;
+  transition: all var(--fastshop-transition-fast);
+}
+
+.fastshop-search-input:focus {
+  outline: none;
+  border-color: var(--fastshop-primary);
+  box-shadow: 0 0 0 3px rgba(0, 255, 122, 0.2);
+}
+
+.fastshop-search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--fastshop-gray-500);
+}
+
+/* Fastshop Breadcrumb */
+.fastshop-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--fastshop-spacing-sm);
+  font-size: 0.875rem;
+  color: var(--fastshop-gray-600);
+  margin-bottom: var(--fastshop-spacing-lg);
+}
+
+.fastshop-breadcrumb-item {
+  color: var(--fastshop-gray-600);
+  text-decoration: none;
+  transition: color var(--fastshop-transition-fast);
+}
+
+.fastshop-breadcrumb-item:hover {
+  color: var(--fastshop-primary);
+}
+
+.fastshop-breadcrumb-separator {
+  color: var(--fastshop-gray-400);
+}
+
+.fastshop-breadcrumb-current {
+  color: var(--fastshop-gray-800);
+  font-weight: 500;
+}
+
+/* Fastshop Pagination */
+.fastshop-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--fastshop-spacing-sm);
+  margin-top: var(--fastshop-spacing-2xl);
+}
+
+.fastshop-pagination-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--fastshop-radius-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all var(--fastshop-transition-fast);
+}
+
+.fastshop-pagination-item:not(.active) {
+  background-color: var(--fastshop-white);
+  color: var(--fastshop-gray-700);
+  border: 1px solid var(--fastshop-gray-300);
+}
+
+.fastshop-pagination-item:not(.active):hover {
+  background-color: var(--fastshop-gray-50);
+  border-color: var(--fastshop-primary);
+  color: var(--fastshop-primary);
+}
+
+.fastshop-pagination-item.active {
+  background-color: var(--fastshop-primary);
+  color: var(--fastshop-white);
+  border-color: var(--fastshop-primary);
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+  .fastshop-nav-menu {
+    display: none;
+  }
+  
+  .fastshop-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--fastshop-spacing-md);
+  }
+}
+
+@media (max-width: 480px) {
+  .fastshop-product-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .fastshop-filter-sidebar {
+    display: none;
+  }
+}

@@ -1,0 +1,54 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Realme GT Neo 5 - White -->
+  <defs>
+    <linearGradient id="realmeWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f8fafc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e2e8f0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="realmeScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1f2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#111827;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Phone body -->
+  <rect x="50" y="50" width="300" height="500" rx="35" fill="url(#realmeWhite)" stroke="#cbd5e1" stroke-width="2"/>
+  
+  <!-- Screen -->
+  <rect x="70" y="90" width="260" height="420" rx="25" fill="url(#realmeScreen)"/>
+  
+  <!-- Punch hole camera -->
+  <circle cx="200" cy="110" r="6" fill="#000"/>
+  
+  <!-- Realme UI -->
+  <rect x="80" y="140" width="240" height="60" rx="15" fill="#1f2937" opacity="0.8"/>
+  
+  <!-- App icons -->
+  <rect x="90" y="220" width="40" height="40" rx="10" fill="#FF6B35"/>
+  <rect x="140" y="220" width="40" height="40" rx="10" fill="#00D4AA"/>
+  <rect x="190" y="220" width="40" height="40" rx="10" fill="#4ECDC4"/>
+  <rect x="240" y="220" width="40" height="40" rx="10" fill="#45B7D1"/>
+  
+  <rect x="90" y="270" width="40" height="40" rx="10" fill="#96CEB4"/>
+  <rect x="140" y="270" width="40" height="40" rx="10" fill="#FFEAA7"/>
+  <rect x="190" y="270" width="40" height="40" rx="10" fill="#DDA0DD"/>
+  
+  <!-- Camera module (back) -->
+  <rect x="60" y="350" width="100" height="80" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="85" cy="375" r="18" fill="#000"/>
+  <circle cx="115" cy="375" r="15" fill="#000"/>
+  <circle cx="145" cy="375" r="12" fill="#000"/>
+  <circle cx="100" cy="405" r="8" fill="#000"/>
+  
+  <!-- LED flash -->
+  <circle cx="135" cy="405" r="6" fill="#fbbf24"/>
+  
+  <!-- Realme logo -->
+  <text x="200" y="420" text-anchor="middle" fill="#FF6B35" font-size="18" font-family="Arial" font-weight="bold">realme</text>
+  
+  <!-- Model text -->
+  <text x="200" y="500" text-anchor="middle" fill="#374151" font-size="14" font-family="Arial" font-weight="bold">GT Neo 5</text>
+  <text x="200" y="520" text-anchor="middle" fill="#6b7280" font-size="12" font-family="Arial">256GB - White</text>
+</svg>

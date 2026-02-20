@@ -1,0 +1,53 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- iPhone 15 Pro - Blue Titanium -->
+  <defs>
+    <linearGradient id="titaniumBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="screen15ProBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Phone body -->
+  <rect x="50" y="50" width="300" height="500" rx="40" fill="url(#titaniumBlue)" stroke="#1e40af" stroke-width="2"/>
+  
+  <!-- Screen -->
+  <rect x="70" y="90" width="260" height="420" rx="25" fill="url(#screen15ProBlue)"/>
+  
+  <!-- Dynamic Island -->
+  <ellipse cx="200" cy="110" rx="30" ry="8" fill="#000"/>
+  
+  <!-- Action button -->
+  <rect x="85" y="120" width="30" height="6" rx="3" fill="#1e40af"/>
+  
+  <!-- iOS 17 interface -->
+  <rect x="80" y="140" width="240" height="60" rx="15" fill="#1e40af" opacity="0.8"/>
+  
+  <!-- App icons -->
+  <rect x="90" y="220" width="40" height="40" rx="10" fill="#FF3B30"/>
+  <rect x="140" y="220" width="40" height="40" rx="10" fill="#FF9500"/>
+  <rect x="190" y="220" width="40" height="40" rx="10" fill="#FFCC00"/>
+  <rect x="240" y="220" width="40" height="40" rx="10" fill="#4CD964"/>
+  
+  <rect x="90" y="270" width="40" height="40" rx="10" fill="#5AC8FA"/>
+  <rect x="140" y="270" width="40" height="40" rx="10" fill="#5856D6"/>
+  <rect x="190" y="270" width="40" height="40" rx="10" fill="#FF2D55"/>
+  
+  <!-- Camera module (back) -->
+  <rect x="60" y="350" width="80" height="80" rx="20" fill="#2c2c2c" opacity="0.8"/>
+  <circle cx="80" cy="370" r="12" fill="#1a1a1a"/>
+  <circle cx="110" cy="370" r="12" fill="#1a1a1a"/>
+  <circle cx="95" cy="395" r="12" fill="#1a1a1a"/>
+  
+  <!-- Apple logo -->
+  <path d="M200 420 Q190 410 180 420 Q170 440 180 460 Q190 470 200 460 Q210 470 220 460 Q230 440 220 420 Q210 410 200 420 M200 440 Q195 435 190 440 Q185 450 190 455 Q195 460 200 455 Q205 460 210 455 Q215 450 210 440 Q205 435 200 440" fill="#1e40af"/>
+  
+  <!-- Model text -->
+  <text x="200" y="500" text-anchor="middle" fill="#1e40af" font-size="14" font-family="Arial" font-weight="bold">iPhone 15 Pro</text>
+  <text x="200" y="520" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="Arial">Blue Titanium</text>
+</svg>

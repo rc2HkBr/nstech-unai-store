@@ -1,0 +1,41 @@
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- iPhone 17 Pro Max Side View -->
+  <defs>
+    <linearGradient id="sideGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3a3a3a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#5a5a5a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3a3a3a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Side profile -->
+  <rect x="100" y="50" width="200" height="500" rx="15" fill="url(#sideGradient)" stroke="#444" stroke-width="1"/>
+  
+  <!-- Volume buttons -->
+  <rect x="85" y="150" width="15" height="40" rx="3" fill="#666"/>
+  <rect x="85" y="200" width="15" height="40" rx="3" fill="#666"/>
+  
+  <!-- Power button -->
+  <rect x="300" y="180" width="15" height="60" rx="3" fill="#666"/>
+  
+  <!-- Camera bump -->
+  <rect x="95" y="120" width="10" height="80" rx="5" fill="#2c2c2c"/>
+  
+  <!-- USB-C port -->
+  <rect x="185" y="530" width="30" height="8" rx="4" fill="#1a1a1a"/>
+  
+  <!-- Speaker grilles -->
+  <rect x="160" y="530" width="20" height="8" rx="4" fill="#333"/>
+  <rect x="220" y="530" width="20" height="8" rx="4" fill="#333"/>
+  
+  <!-- Antenna bands -->
+  <rect x="100" y="200" width="200" height="3" fill="#666"/>
+  <rect x="100" y="400" width="200" height="3" fill="#666"/>
+  
+  <!-- Thickness indicators -->
+  <text x="200" y="30" text-anchor="middle" fill="#fff" font-size="14" font-family="Arial">8.8mm</text>
+  <text x="200" y="580" text-anchor="middle" fill="#fff" font-size="14" font-family="Arial">Titanium Frame</text>
+  
+  <!-- Dimensions -->
+  <text x="200" y="300" text-anchor="middle" fill="#888" font-size="12" font-family="Arial">Ultra-Thin Design</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Wireless Charger -->
+  <defs>
+    <radialGradient id="chargerGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#f3f4f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e5e7eb;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="ledGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Base -->
+  <circle cx="150" cy="150" r="100" fill="url(#chargerGradient)" stroke="#d1d5db" stroke-width="3"/>
+  
+  <!-- Charging pad -->
+  <circle cx="150" cy="150" r="80" fill="#f9fafb" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Charging coil indicator -->
+  <circle cx="150" cy="150" r="50" fill="none" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- LED indicator -->
+  <circle cx="150" cy="100" r="8" fill="url(#ledGradient)"/>
+  <circle cx="150" cy="100" r="4" fill="#ffffff" opacity="0.8"/>
+  
+  <!-- Phone silhouette -->
+  <rect x="125" y="130" width="50" height="40" rx="8" fill="#1f2937" opacity="0.3"/>
+  
+  <!-- Wireless symbol -->
+  <path d="M150 170 Q140 160 140 150 Q140 140 150 130 M150 170 Q160 160 160 150 Q160 140 150 130" 
+        stroke="#3b82f6" stroke-width="2" fill="none"/>
+  
+  <!-- Brand text -->
+  <text x="150" y="220" text-anchor="middle" fill="#374151" font-size="14" font-family="Arial" font-weight="bold">Carregador Wireless</text>
+  <text x="150" y="240" text-anchor="middle" fill="#6b7280" font-size="12" font-family="Arial">15W Fast Charge</text>
+</svg>
